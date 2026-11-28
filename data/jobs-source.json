@@ -1,5 +1,23 @@
 [
   {
+    "id": "fecd0121-717e-4a65-a257-796f430cc768",
+    "title": "Software Engineer",
+    "company": "Infosys",
+    "companyType": "Mass Recruiter",
+    "category": "Mass Recruiter",
+    "location": "Chennai",
+    "experience": "0-2 Years",
+    "skills": [
+      "Java",
+      "AWS",
+      "Node.js",
+      "SQL"
+    ],
+    "postedOn": "2026-11-28",
+    "status": "Open",
+    "applyLink": "https://careers.infosys.com"
+  },
+  {
     "id": "6a7ee8f9-df75-46fa-8b20-ab91495d258f",
     "title": "SDE Intern",
     "company": "Microsoft",
