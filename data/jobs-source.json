@@ -1,5 +1,41 @@
 [
   {
+    "id": "ff851298-b137-4f19-8031-f24b25114085",
+    "title": "SDE Intern",
+    "company": "Paytm",
+    "companyType": "Internship",
+    "category": "Internship",
+    "location": "Hyderabad",
+    "experience": "Internship",
+    "skills": [
+      "Docker",
+      "Data Structures",
+      "SQL",
+      "Cloud"
+    ],
+    "postedOn": "2026-12-01",
+    "status": "Open",
+    "applyLink": "https://careers.paytm.com"
+  },
+  {
+    "id": "b35bd4da-737b-46cb-90c3-a294b1414264",
+    "title": "Software Engineer",
+    "company": "TCS",
+    "companyType": "Mass Recruiter",
+    "category": "Mass Recruiter",
+    "location": "Remote",
+    "experience": "0-2 Years",
+    "skills": [
+      "Python",
+      "Docker",
+      "Data Structures",
+      "Machine Learning"
+    ],
+    "postedOn": "2026-12-01",
+    "status": "Open",
+    "applyLink": "https://careers.tcs.com"
+  },
+  {
     "id": "fecd0121-717e-4a65-a257-796f430cc768",
     "title": "Software Engineer",
     "company": "Infosys",
@@ -180,25 +216,6 @@
     "applyLink": "https://careers.freshworks.com"
   },
   {
-    "id": "e5145e6d-b3fb-4a8a-aef9-4ac2079034b3",
-    "title": "SDE Intern",
-    "company": "Paytm",
-    "companyType": "Internship",
-    "category": "Internship",
-    "location": "Bangalore",
-    "experience": "Internship",
-    "skills": [
-      "Data Structures",
-      "Machine Learning",
-      "Docker",
-      "Python"
-    ],
-    "postedOn": "2026-11-01",
-    "status": "Closed",
-    "applyLink": "https://careers.paytm.com",
-    "closedOn": "2026-11-22"
-  },
-  {
     "id": "a50c61b9-8281-480f-acba-ce3d29a49799",
     "title": "Software Engineer",
     "company": "HCL",
@@ -254,24 +271,5 @@
     "status": "Closed",
     "applyLink": "https://careers.techmahindra.com",
     "closedOn": "2026-11-24"
-  },
-  {
-    "id": "73c040c3-27b1-4dad-8422-e3335a2f6492",
-    "title": "Software Engineer",
-    "company": "TCS",
-    "companyType": "Mass Recruiter",
-    "category": "Mass Recruiter",
-    "location": "Chennai",
-    "experience": "0-2 Years",
-    "skills": [
-      "Cloud",
-      "Machine Learning",
-      "AWS",
-      "React"
-    ],
-    "postedOn": "2026-10-27",
-    "status": "Closed",
-    "applyLink": "https://careers.tcs.com",
-    "closedOn": "2026-11-22"
   }
 ]
