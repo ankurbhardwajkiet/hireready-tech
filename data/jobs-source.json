@@ -1,5 +1,23 @@
 [
   {
+    "id": "f96e0fb4-d0c8-420c-bee6-1301b921830d",
+    "title": "Software Engineer",
+    "company": "Tech Mahindra",
+    "companyType": "Mass Recruiter",
+    "category": "Mass Recruiter",
+    "location": "Hyderabad",
+    "experience": "0-2 Years",
+    "skills": [
+      "Python",
+      "AWS",
+      "SQL",
+      "Cloud"
+    ],
+    "postedOn": "2026-12-02",
+    "status": "Open",
+    "applyLink": "https://careers.techmahindra.com"
+  },
+  {
     "id": "ff851298-b137-4f19-8031-f24b25114085",
     "title": "SDE Intern",
     "company": "Paytm",
@@ -252,24 +270,5 @@
     "status": "Closed",
     "applyLink": "https://careers.wipro.com",
     "closedOn": "2026-11-26"
-  },
-  {
-    "id": "5964b038-f5ce-4610-99df-c2e2e876088c",
-    "title": "Software Engineer",
-    "company": "Tech Mahindra",
-    "companyType": "Mass Recruiter",
-    "category": "Mass Recruiter",
-    "location": "India",
-    "experience": "0-2 Years",
-    "skills": [
-      "Node.js",
-      "Machine Learning",
-      "Cloud",
-      "AWS"
-    ],
-    "postedOn": "2026-10-29",
-    "status": "Closed",
-    "applyLink": "https://careers.techmahindra.com",
-    "closedOn": "2026-11-24"
   }
 ]
