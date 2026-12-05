@@ -1,5 +1,23 @@
 [
   {
+    "id": "534537d3-a425-4f87-b87a-c3bd3a088cf8",
+    "title": "Software Engineer",
+    "company": "Wipro",
+    "companyType": "Mass Recruiter",
+    "category": "Mass Recruiter",
+    "location": "Chennai",
+    "experience": "0-2 Years",
+    "skills": [
+      "Java",
+      "SQL",
+      "AWS",
+      "Cloud"
+    ],
+    "postedOn": "2026-12-05",
+    "status": "Open",
+    "applyLink": "https://careers.wipro.com"
+  },
+  {
     "id": "f96e0fb4-d0c8-420c-bee6-1301b921830d",
     "title": "Software Engineer",
     "company": "Tech Mahindra",
@@ -232,43 +250,5 @@
     "postedOn": "2026-11-18",
     "status": "Open",
     "applyLink": "https://careers.freshworks.com"
-  },
-  {
-    "id": "a50c61b9-8281-480f-acba-ce3d29a49799",
-    "title": "Software Engineer",
-    "company": "HCL",
-    "companyType": "Mass Recruiter",
-    "category": "Mass Recruiter",
-    "location": "Hyderabad",
-    "experience": "0-2 Years",
-    "skills": [
-      "SQL",
-      "Java",
-      "Cloud",
-      "Docker"
-    ],
-    "postedOn": "2026-11-01",
-    "status": "Closed",
-    "applyLink": "https://careers.hcl.com",
-    "closedOn": "2026-11-27"
-  },
-  {
-    "id": "4b0d1fbd-abf1-456b-a798-687315cd6dad",
-    "title": "Software Engineer",
-    "company": "Wipro",
-    "companyType": "Mass Recruiter",
-    "category": "Mass Recruiter",
-    "location": "Remote",
-    "experience": "0-2 Years",
-    "skills": [
-      "Machine Learning",
-      "Data Structures",
-      "React",
-      "Docker"
-    ],
-    "postedOn": "2026-10-31",
-    "status": "Closed",
-    "applyLink": "https://careers.wipro.com",
-    "closedOn": "2026-11-26"
   }
 ]
