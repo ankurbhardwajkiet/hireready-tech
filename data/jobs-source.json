@@ -212,8 +212,9 @@
       "Cloud"
     ],
     "postedOn": "2026-11-18",
-    "status": "Open",
-    "applyLink": "https://careers.zoho.com"
+    "status": "Closed",
+    "applyLink": "https://careers.zoho.com",
+    "closedOn": "2026-12-09"
   },
   {
     "id": "796f82d1-51c4-44bb-965b-5ff0ec50060a",
@@ -230,8 +231,9 @@
       "Cloud"
     ],
     "postedOn": "2026-11-18",
-    "status": "Open",
-    "applyLink": "https://careers.phonepe.com"
+    "status": "Closed",
+    "applyLink": "https://careers.phonepe.com",
+    "closedOn": "2026-12-09"
   },
   {
     "id": "8c044cda-ea1d-40e8-9e64-fc9b2a03227f",
@@ -248,7 +250,8 @@
       "Python"
     ],
     "postedOn": "2026-11-18",
-    "status": "Open",
-    "applyLink": "https://careers.freshworks.com"
+    "status": "Closed",
+    "applyLink": "https://careers.freshworks.com",
+    "closedOn": "2026-12-09"
   }
 ]
