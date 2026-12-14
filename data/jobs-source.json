@@ -1,5 +1,23 @@
 [
   {
+    "id": "f908bff5-69fb-43ce-8c9a-dbf3a78c6f1d",
+    "title": "Software Engineer",
+    "company": "HCL",
+    "companyType": "Mass Recruiter",
+    "category": "Mass Recruiter",
+    "location": "Bangalore",
+    "experience": "0-2 Years",
+    "skills": [
+      "SQL",
+      "Docker",
+      "Cloud",
+      "Data Structures"
+    ],
+    "postedOn": "2026-12-14",
+    "status": "Open",
+    "applyLink": "https://careers.hcl.com"
+  },
+  {
     "id": "534537d3-a425-4f87-b87a-c3bd3a088cf8",
     "title": "Software Engineer",
     "company": "Wipro",
