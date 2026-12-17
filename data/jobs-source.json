@@ -1,5 +1,23 @@
 [
   {
+    "id": "7cfcbefa-0eb9-43d5-9698-0124edad2c5b",
+    "title": "Backend Developer",
+    "company": "Freshworks",
+    "companyType": "Product Based",
+    "category": "Product Based",
+    "location": "Chennai",
+    "experience": "1-3 Years",
+    "skills": [
+      "SQL",
+      "Node.js",
+      "Docker",
+      "AWS"
+    ],
+    "postedOn": "2026-12-17",
+    "status": "Open",
+    "applyLink": "https://careers.freshworks.com"
+  },
+  {
     "id": "f908bff5-69fb-43ce-8c9a-dbf3a78c6f1d",
     "title": "Software Engineer",
     "company": "HCL",
@@ -220,62 +238,5 @@
     "status": "Closed",
     "applyLink": "https://careers.swiggy.com",
     "closedOn": "2026-12-11"
-  },
-  {
-    "id": "11d3d725-041f-4932-9c0a-36628ae4ddbb",
-    "title": "Backend Developer",
-    "company": "Zoho",
-    "companyType": "Product Based",
-    "category": "Product Based",
-    "location": "Hyderabad",
-    "experience": "1-3 Years",
-    "skills": [
-      "React",
-      "AWS",
-      "Machine Learning",
-      "Cloud"
-    ],
-    "postedOn": "2026-11-18",
-    "status": "Closed",
-    "applyLink": "https://careers.zoho.com",
-    "closedOn": "2026-12-09"
-  },
-  {
-    "id": "796f82d1-51c4-44bb-965b-5ff0ec50060a",
-    "title": "SDE Intern",
-    "company": "PhonePe",
-    "companyType": "Internship",
-    "category": "Internship",
-    "location": "Hyderabad",
-    "experience": "Internship",
-    "skills": [
-      "Docker",
-      "Java",
-      "React",
-      "Cloud"
-    ],
-    "postedOn": "2026-11-18",
-    "status": "Closed",
-    "applyLink": "https://careers.phonepe.com",
-    "closedOn": "2026-12-09"
-  },
-  {
-    "id": "8c044cda-ea1d-40e8-9e64-fc9b2a03227f",
-    "title": "Backend Developer",
-    "company": "Freshworks",
-    "companyType": "Product Based",
-    "category": "Product Based",
-    "location": "India",
-    "experience": "1-3 Years",
-    "skills": [
-      "Node.js",
-      "Cloud",
-      "AWS",
-      "Python"
-    ],
-    "postedOn": "2026-11-18",
-    "status": "Closed",
-    "applyLink": "https://careers.freshworks.com",
-    "closedOn": "2026-12-09"
   }
 ]
