@@ -1,5 +1,23 @@
 [
   {
+    "id": "17bd8155-a7cf-47f3-be16-6003d429626c",
+    "title": "SDE Intern",
+    "company": "Google",
+    "companyType": "Internship",
+    "category": "Internship",
+    "location": "Remote",
+    "experience": "Internship",
+    "skills": [
+      "React",
+      "AWS",
+      "Python",
+      "Data Structures"
+    ],
+    "postedOn": "2026-12-22",
+    "status": "Open",
+    "applyLink": "https://careers.google.com"
+  },
+  {
     "id": "040a93a7-2cd8-4fce-bc24-15c62f1aad4d",
     "title": "Backend Developer",
     "company": "Flipkart",
@@ -194,8 +212,9 @@
       "Cloud"
     ],
     "postedOn": "2026-12-01",
-    "status": "Open",
-    "applyLink": "https://careers.paytm.com"
+    "status": "Closed",
+    "applyLink": "https://careers.paytm.com",
+    "closedOn": "2026-12-22"
   },
   {
     "id": "b35bd4da-737b-46cb-90c3-a294b1414264",
