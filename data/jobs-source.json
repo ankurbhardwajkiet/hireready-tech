@@ -1,5 +1,23 @@
 [
   {
+    "id": "99a083a3-dfd9-4c28-ba90-fa8371c1640e",
+    "title": "SDE Intern",
+    "company": "Microsoft",
+    "companyType": "Internship",
+    "category": "Internship",
+    "location": "Hyderabad",
+    "experience": "Internship",
+    "skills": [
+      "Cloud",
+      "AWS",
+      "Docker",
+      "Java"
+    ],
+    "postedOn": "2026-12-24",
+    "status": "Open",
+    "applyLink": "https://careers.microsoft.com"
+  },
+  {
     "id": "17bd8155-a7cf-47f3-be16-6003d429626c",
     "title": "SDE Intern",
     "company": "Google",
@@ -249,7 +267,8 @@
       "SQL"
     ],
     "postedOn": "2026-11-28",
-    "status": "Open",
-    "applyLink": "https://careers.infosys.com"
+    "status": "Closed",
+    "applyLink": "https://careers.infosys.com",
+    "closedOn": "2026-12-24"
   }
 ]
